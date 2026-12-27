@@ -1,7 +1,7 @@
 <h1 align="center">K N T L</h1>
 
 <p>
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ipincamp&" alt="ipincamp" width="1024" />
+    <img align="center" src="https://streak-stats.demolab.com/?user=ipincamp" alt="ipincamp" width="1024" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-    𝘼𝙣 𝙚𝙣𝙩𝙝𝙪𝙨𝙞𝙖𝙨𝙩𝙞𝙘 𝙙𝙚𝙫𝙚𝙡𝙤𝙥𝙚𝙧 𝙬𝙞𝙩𝙝 𝙂𝙤, 𝙇𝙖𝙧𝙖𝙫𝙚𝙡, 𝙖𝙣𝙙 𝙁𝙡𝙪𝙩𝙩𝙚𝙧
+    𝘼𝙣 𝙚𝙣𝙩𝙝𝙪𝙨𝙞𝙖𝙨𝙩𝙞𝙘 𝙙𝙚𝙫𝙚𝙡𝙤𝙥𝙚𝙧 𝙬𝙞𝙩𝙝 𝙂𝙤, Rust, 𝙖𝙣𝙙 𝙁𝙡𝙪𝙩𝙩𝙚𝙧
     <br />
     𝘼𝙧𝙘𝙝 𝙇𝙞𝙣𝙪𝙭 𝙪𝙨𝙚𝙧 - 𝘾𝙤𝙛𝙛𝙚𝙚 𝙡𝙤𝙫𝙚𝙧 - 𝙍𝙚𝙖𝙙𝙮 𝙩𝙤 𝙗𝙪𝙞𝙡𝙙 𝙨𝙤𝙢𝙚𝙩𝙝𝙞𝙣𝙜
     <br />
@@ -75,8 +75,8 @@
 
 ## 𝙂𝙞𝙩𝙝𝙪𝙗 𝙎𝙩𝙖𝙩𝙞𝙨𝙩𝙞𝙘𝙨
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ipincamp&show_icons=true&theme=cobalt" alt="ipincamp_github_stats" /><br /><br />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ipincamp&layout=compact&langs_count=10&hide=html,css&theme=midnight-purple" alt="ipincamp_top_langs" />
+  <img align="center" src="https://github-readme-stats.shion.dev/api?username=ipincamp&include_all_commits=true&count_private=true" alt="ipincamp_github_stats" /><br /><br />
+  <img align="center" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ipincamp&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="ipincamp_top_langs" />
 </p>
 
 <hr />
